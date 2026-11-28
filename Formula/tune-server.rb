@@ -1,8 +1,8 @@
 class TuneServer < Formula
   desc "Multi-room music server (Rust) with DLNA/UPnP, streaming, and web UI"
-  homepage "https://mozaiklabs.fr"
+  homepage "https://tune.audio"
   version "1.0.0-rc14"
-  license "MIT"
+  license "BUSL-1.1"
 
   on_macos do
     if Hardware::CPU.arm?
