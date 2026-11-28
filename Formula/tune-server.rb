@@ -6,20 +6,20 @@ class TuneServer < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/renesenses/tune-server-rust/releases/download/v1.0.0-rc14/tune-server-v1.0.0-rc14-macos-aarch64.tar.gz"
+      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-macos-aarch64.tar.gz"
       sha256 "01399d532627eea6d4589ad8c5d9f5b8d2ed7dc48a3a49b0e7590c5143660ff0"
     else
-      url "https://github.com/renesenses/tune-server-rust/releases/download/v1.0.0-rc14/tune-server-v1.0.0-rc14-macos-x86_64.tar.gz"
+      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-macos-x86_64.tar.gz"
       sha256 "5a13ff8b0455cd75bbafa75a3352f81e23f16ca05430c4c6814e6537428dbc80"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/renesenses/tune-server-rust/releases/download/v1.0.0-rc14/tune-server-v1.0.0-rc14-linux-aarch64.tar.gz"
+      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-linux-aarch64.tar.gz"
       sha256 "630c6a6cf51a38e7a1bbfdb8714677cf884522de59747bed4b5442fcbec81738"
     else
-      url "https://github.com/renesenses/tune-server-rust/releases/download/v1.0.0-rc14/tune-server-v1.0.0-rc14-linux-x86_64.tar.gz"
+      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-linux-x86_64.tar.gz"
       sha256 "25396f33058d42ac2a692c153adc741e8e3736c5a65b35844467322e275d652f"
     end
   end
