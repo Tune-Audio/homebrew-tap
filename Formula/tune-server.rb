@@ -1,26 +1,26 @@
 class TuneServer < Formula
   desc "Multi-room music server (Rust) with DLNA/UPnP, streaming, and web UI"
   homepage "https://tune.audio"
-  version "1.0.0-rc14"
+  version "1.0.0-rc14.1"
   license "BUSL-1.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-macos-aarch64.tar.gz"
-      sha256 "01399d532627eea6d4589ad8c5d9f5b8d2ed7dc48a3a49b0e7590c5143660ff0"
+      url "https://download.tune.audio/1.0.0-rc14.1/tune-server-v1.0.0-rc14.1-macos-aarch64.tar.gz"
+      sha256 "a69c5c99c8381e26a2b22796bf6c656c4154b78c3c1a5e043e775eb16f37d0ba"
     else
-      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-macos-x86_64.tar.gz"
-      sha256 "5a13ff8b0455cd75bbafa75a3352f81e23f16ca05430c4c6814e6537428dbc80"
+      url "https://download.tune.audio/1.0.0-rc14.1/tune-server-v1.0.0-rc14.1-macos-x86_64.tar.gz"
+      sha256 "9f700b30676eb98f3fb788f45abcb7758c0424ae4ce6e2ebf2d75717d6352da9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-linux-aarch64.tar.gz"
-      sha256 "630c6a6cf51a38e7a1bbfdb8714677cf884522de59747bed4b5442fcbec81738"
+      url "https://download.tune.audio/1.0.0-rc14.1/tune-server-v1.0.0-rc14.1-linux-aarch64.tar.gz"
+      sha256 "5b41d018077f05da7b0745372ed2a963824b37762b25043d0a32345bdf2dfd1a"
     else
-      url "https://download.tune.audio/1.0.0-rc14/tune-server-v1.0.0-rc14-linux-x86_64.tar.gz"
-      sha256 "25396f33058d42ac2a692c153adc741e8e3736c5a65b35844467322e275d652f"
+      url "https://download.tune.audio/1.0.0-rc14.1/tune-server-v1.0.0-rc14.1-linux-x86_64.tar.gz"
+      sha256 "82fde085d30792c72f321685c5c8b7d8f45f69b05321290ac9a34dc17ea622c8"
     end
   end
 
@@ -72,7 +72,7 @@ class TuneServer < Formula
 
   def caveats
     <<~EOS
-      Tune Server v1.0.0-rc14 (Rust) installed!
+      Tune Server v1.0.0-rc14.1 (Rust) installed!
 
       Start: tune-server-launcher
       Web UI: http://localhost:8888
