@@ -1,11 +1,11 @@
 # Homebrew Tap
 
-Custom Homebrew tap for renesenses projects.
+Custom Homebrew tap for Tune Audio projects.
 
 ## Installation
 
 ```bash
-brew tap renesenses/tap
+brew tap tune-audio/tap
 ```
 
 ## Available Formulae
@@ -16,15 +16,26 @@ brew tap renesenses/tap
 
 ### Tune Server
 
+If Homebrew reports `Formulae found in multiple taps` and `brew tap` lists
+`renesenses/tap`, remove the old tap before installing from Tune Audio:
+
 ```bash
-brew install renesenses/tap/tune-server
+brew untap renesenses/tap
+brew install tune-audio/tap/tune-server
+```
+
+If Homebrew lists packages that would be removed, review that list before
+confirming. For a fresh installation:
+
+```bash
+brew install tune-audio/tap/tune-server
 brew services start tune-server
 ```
 
 To update:
 
 ```bash
-brew update && brew upgrade tune-server
+brew update && brew upgrade tune-audio/tap/tune-server
 ```
 
 ## Available Casks

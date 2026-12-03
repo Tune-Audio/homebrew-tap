@@ -71,7 +71,7 @@ class TuneServer < Formula
   end
 
   def caveats
-    <<~EOS
+    message = <<~EOS
       Tune Server v1.0.0-rc14.1 (Rust) installed!
 
       Start: tune-server-launcher
@@ -82,8 +82,17 @@ class TuneServer < Formula
       Après une mise à jour, redémarrez le serveur :
       brew services restart tune-server (ou relancez tune-server-launcher).
 
-      Legacy Python version: brew install renesenses/tap/tune-server-python
+      Legacy Python version: brew install tune-audio/tap/tune-server-python
     EOS
+    if Tap.fetch("renesenses/tap").installed?
+      message += <<~EOS
+
+        Homebrew found the old renesenses/tap. To resolve "Formulae found in multiple taps", run:
+          brew untap renesenses/tap
+          brew install tune-audio/tap/tune-server
+      EOS
+    end
+    message
   end
 
   service do
