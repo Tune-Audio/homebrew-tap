@@ -1,24 +1,24 @@
 class TuneServer < Formula
   desc "Multi-room music server (Rust) with DLNA/UPnP, streaming, and web UI"
   homepage "https://tune.audio"
-  version "1.0.0-rc17.1"
+  version "1.0.0-rc18.1"
   license "BUSL-1.1"
 
   on_macos do
     # Plus de livraison macOS Intel depuis la rc16 (08/12/2026) :
     # Homebrew refuse proprement un Mac Intel.
     depends_on arch: :arm64
-    url "https://download.tune.audio/1.0.0-rc17.1/tune-server-v1.0.0-rc17.1-macos-aarch64.tar.gz"
-    sha256 "5e1a2d11fd5f81deb8a6b5068cc4772424c53bc3534d492c68e79f7c6d747da1"
+    url "https://download.tune.audio/1.0.0-rc18.1/tune-server-v1.0.0-rc18.1-macos-aarch64.tar.gz"
+    sha256 "8d19922d07c3a6f5ffa624dcddf891541a24a276ab2812fc33a9467906585d52"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://download.tune.audio/1.0.0-rc17.1/tune-server-v1.0.0-rc17.1-linux-aarch64.tar.gz"
-      sha256 "5a41a61e428cd9a7dc6b87429bfdf0f592a9093eadc51b7fa730d5b9467eb2b3"
+      url "https://download.tune.audio/1.0.0-rc18.1/tune-server-v1.0.0-rc18.1-linux-aarch64.tar.gz"
+      sha256 "9ac92c61e44f7730bbe9800610344a2cda86b376fccdf9be89a6666d5e9332af"
     else
-      url "https://download.tune.audio/1.0.0-rc17.1/tune-server-v1.0.0-rc17.1-linux-x86_64.tar.gz"
-      sha256 "0617e7372598f73a24b1c1cc632edc8d31601713ddc129e9a1c2e7f2f4b5ae87"
+      url "https://download.tune.audio/1.0.0-rc18.1/tune-server-v1.0.0-rc18.1-linux-x86_64.tar.gz"
+      sha256 "1a6adbc7e8dab808dd0dec3c608e420d90ab471eeb9c74514b89e0d9e57b46aa"
     end
   end
 
@@ -36,7 +36,6 @@ class TuneServer < Formula
 
     (bin/"tune-server-launcher").write <<~EOS
       #!/bin/bash
-      export PATH="#{Formula["ffmpeg"].opt_bin}:$PATH"
       export TUNE_PORT="${TUNE_PORT:-8888}"
       # opt_* et non pkgshare/bin : ces chemins sont ecrits EN DUR dans le
       # lanceur au moment de l'installation. `pkgshare` designe le Cellar
@@ -70,7 +69,7 @@ class TuneServer < Formula
 
   def caveats
     <<~EOS
-      Tune Server v1.0.0-rc17.1 (Rust) installed!
+      Tune Server v1.0.0-rc18.1 (Rust) installed!
 
       Start: tune-server-launcher
       Web UI: http://localhost:8888
