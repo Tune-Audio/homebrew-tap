@@ -1,24 +1,24 @@
 class TuneServer < Formula
   desc "Multi-room music server (Rust) with DLNA/UPnP, streaming, and web UI"
   homepage "https://tune.audio"
-  version "1.0.0-rc21"
+  version "1.0.0"
   license "BUSL-1.1"
 
   on_macos do
     # Plus de livraison macOS Intel depuis la rc16 (08/12/2026) :
     # Homebrew refuse proprement un Mac Intel.
     depends_on arch: :arm64
-    url "https://download.tune.audio/1.0.0-rc21/tune-server-v1.0.0-rc21-macos-aarch64.tar.gz"
-    sha256 "9470548ceb09e618ef1a7359d089b3646b63fc3b88ca903284a2c41dd1f5b034"
+    url "https://download.tune.audio/1.0.0/tune-server-v1.0.0-macos-aarch64.tar.gz"
+    sha256 "983c4fb3ac4c4af70a25f4ae2f7b7e5b455dee6d7ea5e81e36c9a2bf1cbf54b2"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://download.tune.audio/1.0.0-rc21/tune-server-v1.0.0-rc21-linux-aarch64.tar.gz"
-      sha256 "d28b9c78bd1e6f11493973009f1927651b0a37d1403234f384d741bad2712e0e"
+      url "https://download.tune.audio/1.0.0/tune-server-v1.0.0-linux-aarch64.tar.gz"
+      sha256 "109d57f2fd1ab140224855dea2bf454bf9970ae94e807e8c9e303375770e82bc"
     else
-      url "https://download.tune.audio/1.0.0-rc21/tune-server-v1.0.0-rc21-linux-x86_64.tar.gz"
-      sha256 "53bfc739a78bc3fc160c15a43f270c4550b2e3e987752ff6c86257df1710778e"
+      url "https://download.tune.audio/1.0.0/tune-server-v1.0.0-linux-x86_64.tar.gz"
+      sha256 "7c46d9f3a35554158d1d754e06763089bd0a2e8fca13e9611c31ca45a83d01ea"
     end
   end
 
@@ -69,7 +69,7 @@ class TuneServer < Formula
 
   def caveats
     <<~EOS
-      Tune Server v1.0.0-rc21 (Rust) installed!
+      Tune Server v1.0.0 (Rust) installed!
 
       Start: tune-server-launcher
       Web UI: http://localhost:8888
